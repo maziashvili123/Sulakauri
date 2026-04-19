@@ -1,0 +1,27 @@
+package Utils;
+
+import java.io.IOException;
+import java.io.InputStream;
+import java.nio.file.Files;
+import java.nio.file.Paths;
+import java.util.Properties;
+
+public class ConfigReader {
+    private static String read(String key) {
+        Properties properties = new Properties();
+        try {
+            InputStream inputstream = Files.newInputStream(Paths.get("config.properties"));
+            properties.load(inputstream);
+        } catch (IOException e) {
+            ;
+            System.out.println("config properties file loading error:" + e.getMessage());
+        }
+        return properties.getProperty(key);
+    }
+    public static String get(String key){
+        return read(key);
+    }
+    public static Long getLond(String key){
+        return Long.parseLong(read(key));
+    }
+}

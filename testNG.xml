@@ -1,0 +1,82 @@
+<suite name="parallelTestSuite">
+
+
+    <listeners>
+        <listener  class-name="Utils.TestListener"/>
+    </listeners>
+
+    <test name ="LoginWithInvalidData">
+
+        <parameter name="email" value="marimazia@gmail.com"/>
+        <parameter name="password" value="marikuna1321"/>
+
+        <classes>
+            <class name="org.example.login.ValidLoginTest"/>
+        </classes>
+    </test>
+
+    <test name ="testInvalidLogin">
+        <parameter name="email" value="invalid@gmail.com"/>
+        <parameter name="password" value="mariam123"/>
+
+        <classes>
+            <class name="org.example.login.InvalidLoginTest"/>
+        </classes>
+    </test>
+
+    <test name="EmptyLoginTest">
+        <classes>
+            <class name="org.example.login.EmptyFieldsLoginTest"/>
+        </classes>
+    </test>
+
+    ><test name="inccorectValidationTest">
+    <classes>
+        <class name="org.example.login.InccorectValidationTest"/>
+    </classes>
+
+    </test>
+    <test name ="searchProducts">
+        <classes>
+            <class name="org.example.login.SearchTest"/>
+        </classes>
+    </test>
+
+    <test name="dogmenTest">
+        <classes>
+            <class name="org.example.login.DogmenTest"/>
+        </classes>
+    </test>
+
+    <test name="addDogmenToBasket">
+        <classes>
+            <class name="org.example.login.BestSellerTest"/>
+        </classes>
+    </test>
+
+    <test name="addItemsTest">
+        <classes>
+            <class name="org.example.login.LoginAndAddProductsTest"/>
+        </classes>
+    </test>
+
+    <test name="addPoemItemsToBasket">
+        <classes>
+            <class name="org.example.login.PoemTest"/>
+        </classes>
+
+    </test>
+
+    <test name="basketItems">
+        <classes>
+            <class name="org.example.login.BasketTest"/>
+        </classes>
+    </test>
+
+    <test name="checkOutTest">
+        <classes>
+            <class name="org.example.login.CheckOutTest"/>
+        </classes>
+    </test>
+
+</suite>
